@@ -1,9 +1,9 @@
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: postgres-volume-claim
+  name: jenkins-volume-claim
   labels:
-    app: postgres
+    app: jenkins
 spec:
   storageClassName: manual
   accessModes:
